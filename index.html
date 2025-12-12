@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beleza & Luxo - Salão de Beleza Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Leaflet CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+
+<!-- Leaflet MarkerCluster (opcional) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.1/MarkerCluster.min.css" />
+
+</head>
+<body>
+    <!-- HEADER / NAVBAR -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-spa"></i>
+                <span>Beleza & Luxo</span>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="btn-agendamento">Agendar</button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION COM CARROSSEL -->
+    <section id="home" class="hero">
+        <div class="hero-carousel">
+            <!-- SLIDE 1 -->
+            <div class="carousel-slide active">
+                <div class="hero-content">
+                    <h1 data-anime="slideInLeft">Bem-vinda ao Seu Espaço de Luxo</h1>
+                    <p data-anime="slideInLeft">Transforme sua beleza com nossos serviços premium e profissionais certificados</p>
+                    <button class="btn-primary" data-anime="slideInLeft">Marque sua Consulta</button>
+                </div>
+                <div class="hero-image" data-anime="slideInRight">
+                    <div class="image-placeholder">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SLIDE 2 -->
+            <div class="carousel-slide">
+                <div class="hero-content">
+                    <h1 data-anime="slideInLeft">Cuidamos de Você de Verdade</h1>
+                    <p data-anime="slideInLeft">Experimente o atendimento personalizado e sinta-se ainda mais confiante</p>
+                    <button class="btn-primary" data-anime="slideInLeft">Conheça nossos Serviços</button>
+                </div>
+                <div class="hero-image" data-anime="slideInRight">
+                    <div class="image-placeholder">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SLIDE 3 -->
+            <div class="carousel-slide">
+                <div class="hero-content">
+                    <h1 data-anime="slideInLeft">Equipe Altamente Qualificada</h1>
+                    <p data-anime="slideInLeft">Mais de 10 anos de experiência transformando a beleza feminina</p>
+                    <button class="btn-primary" data-anime="slideInLeft">Fale com a gente</button>
+                </div>
+                <div class="hero-image" data-anime="slideInRight">
+                    <div class="image-placeholder">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SLIDE 4 -->
+            <div class="carousel-slide">
+                <div class="hero-content">
+                    <h1 data-anime="slideInLeft">Ambiente Aconchegante</h1>
+                    <p data-anime="slideInLeft">Relaxe e desfrute de um espaço pensado para seu bem-estar</p>
+                    <button class="btn-primary" data-anime="slideInLeft">Agende Agora</button>
+                </div>
+                <div class="hero-image" data-anime="slideInRight">
+                    <div class="image-placeholder">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTROLES DO CARROSSEL -->
+            <button class="carousel-arrow left" aria-label="Slide anterior">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-arrow right" aria-label="Próximo slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <!-- INDICADORES -->
+            <div class="carousel-indicators"></div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS SECTION -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Corte & Styling</h3>
+                    <p>Cortes modernos e estilos personalizados para valorizar sua beleza</p>
+                    <span class="preco">A partir de R$ 80</span>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Coloração</h3>
+                    <p>Cores vibrantes com tratamento intensivo de hidratação</p>
+                    <span class="preco">A partir de R$ 120</span>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Manicure & Pedicure</h3>
+                    <p>Unhas perfeitas com designs exclusivos e cores tendência</p>
+                    <span class="preco">A partir de R$ 60</span>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Tratamentos Faciais</h3>
+                    <p>Procedimentos faciais com produtos naturais e premium</p>
+                    <span class="preco">A partir de R$ 100</span>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Depilação</h3>
+                    <p>Depilação com técnicas modernas e seguras</p>
+                    <span class="preco">A partir de R$ 50</span>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Pacotes Completos</h3>
+                    <p>Pacotes especiais para noivas, formaturas e eventos</p>
+                    <span class="preco">Sob Consulta</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE SECTION -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h2>Sobre Nós</h2>
+                    <p>Há mais de 10 anos transformando a beleza e autoestima de nossas clientes. Nossa equipe é formada por profissionais certificados e apaixonados pelo que fazem.</p>
+                    <ul class="sobre-lista">
+                        <li><i class="fas fa-check"></i> Profissionais Certificados</li>
+                        <li><i class="fas fa-check"></i> Produtos Premium</li>
+                        <li><i class="fas fa-check"></i> Ambiente Aconchegante</li>
+                        <li><i class="fas fa-check"></i> Atendimento Personalizado</li>
+                    </ul>
+                </div>
+                <div class="sobre-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS SECTION -->
+    <section class="depoimentos">
+        <div class="container">
+            <h2>O Que Nossas Clientes Dizem</h2>
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Saí de lá com uma nova autoestima! Equipe excelente e atenciosa."</p>
+                    <strong>- Mariana Silva</strong>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"O melhor salão da cidade! Voltarei com certeza."</p>
+                    <strong>- Ana Costa</strong>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Ambiente acolhedor e profissionais muito competentes."</p>
+                    <strong>- Carolina Ferreira</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAPA DO ESTABELECIMENTO -->
+<section id="localizacao" class="map-section">
+    <div class="container">
+        <h2>Onde Estamos</h2>
+        <p>Visite nosso salão! Estamos localizados na Rua da Beleza, 123 - Centro, São Paulo, SP.</p>
+        <div class="map-wrapper">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.5862857146803!2d-46.63330892346928!3d-23.550519871629533!2m3!1f0! 2f0!3f0! 3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa6cf%3A0x0! 2sRua%20da%20Beleza%2C%20123%20-%20Centro%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1702000000000"
+                frameborder="0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+        </div>
+    </div>
+</section>
+
+
+<!-- MAPA DO ESTABELECIMENTO COM LEAFLET -->
+<section id="localizacao" class="map-section">
+    <div class="container">
+        <h2>Onde Estamos</h2>
+        <p>Visite nosso salão!  Estamos localizados na Rua da Beleza, 123 - Centro, São Paulo, SP.</p>
+        <div class="map-wrapper" id="mapa"></div>
+        <div class="map-info">
+            <div class="map-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <h3>Endereço</h3>
+                    <p>Rua da Beleza, 123 - Centro<br>São Paulo, SP - 01234-567</p>
+                </div>
+            </div>
+            <div class="map-info-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h3>Telefone</h3>
+                    <p>(11) 3456-7890<br>(11) 98765-4321</p>
+                </div>
+            </div>
+            <div class="map-info-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                    <h3>Horário</h3>
+                    <p>Seg-Sex: 09h - 19h<br>Sáb: 09h - 17h</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- CONTATO SECTION -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contato-grid">
+                <div class="contato-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Endereço</h3>
+                            <p>Rua da Beleza, 123 - Centro</p>
+                            <p>São Paulo, SP - Brasil</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Telefone</h3>
+                            <p>(11) 3456-7890</p>
+                            <p>(11) 98765-4321</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contato@belezaeluxo.com. br</p>
+                            <p>agendamentos@belezaeluxo.com.br</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Horário</h3>
+                            <p>Seg-Sex: 09h - 19h</p>
+                            <p>Sáb:  09h - 17h</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contato-form">
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu Email" required>
+                    <input type="tel" placeholder="Seu Telefone" required>
+                    <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Beleza & Luxo</h4>
+                    <p>Seu espaço de transformação e bem-estar.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Beleza & Luxo. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Leaflet JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+</body>
+</html>
